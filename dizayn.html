@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Разработка дизайна термоэтикетки — Грейс Лейбл, Гродно</title>
+<meta name="description" content="Дизайн термоэтикетки: разработка макета с нуля, подготовка файлов, проверка читаемости штрихкода и кода маркировки.">
+<meta property="og:title" content="Разработка дизайна термоэтикетки — Грейс Лейбл, Гродно">
+<meta property="og:description" content="Дизайн термоэтикетки: разработка макета с нуля, подготовка файлов, проверка читаемости штрихкода и кода маркировки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;700;800&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="hd"><div class="wrap hd__in">
+<a class="lg" href="index.html"><span class="lg__m">ГЛ</span><div><b>Грейс Лейбл</b><span>термоэтикетка · Гродно</span></div></a>
+<nav class="nav"><a href="index.html">Главная</a><a href="produkciya.html">Этикетки</a><a href="chestny-znak.html">Честный знак</a><a href="dizayn.html" class="on">Дизайн</a><a href="kak-zakazat.html">Заказ</a><a href="kontakty.html">Контакты</a></nav>
+<div class="hd__r"><a class="hd__tel" href="tel:+375295566397">+375 (29) 556-63-97</a><a class="btn btn--m" href="tel:+375295566397">Позвонить</a><button class="bg" aria-label="Меню"><svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M0 1h18M0 6h18M0 11h18" stroke="#0E0E10" stroke-width="1.8"/></svg></button></div>
+</div></header>
+<nav class="mnav"><a href="index.html">Главная</a><a href="produkciya.html">Этикетки</a><a href="chestny-znak.html">Честный знак</a><a href="dizayn.html" class="on">Дизайн</a><a href="kak-zakazat.html">Заказ</a><a href="kontakty.html">Контакты</a></nav>
+<section class="hero"><div class="wrap hero__in">
+<div><span class="mono">Дизайн</span>
+<h1>Макет, который<br>не придётся<br><em>переделывать</em></h1>
+<p class="hero__lead">Разработаем дизайн этикетки с нуля или соберём ваш: логотип, состав, цена и код маркировки на одном поле.</p>
+<div class="hero__btns"><a class="btn btn--m btn--lg" href="#zayavka">Рассчитать тираж</a><a class="btn btn--l btn--lg" href="https://wa.me/375295566397" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
+<p class="mono" style="margin-top:22px">дизайн · макет · превью</p></div>
+<figure class="hero__fig"><span class="hero__tag">термопечать</span><img src="assets/img/design.jpg" alt="Разработка макета этикетки"><div class="bars"></div><div class="hero__cap"><span>Разработка макета этикетки</span><span>Гродно</span></div></figure>
+</div></section><section class="sec "><div class="wrap">
+<div class="sec__hd rv"><div><span class="mono">01 — Примерка</span><h2>Соберите этикетку прямо здесь</h2></div><p style="max-width:44ch">Введите название и цену, выберите формат. Так проще понять, сколько места останется под состав и код.</p></div>
+<div class="gen rv" id="gen">
+<div class="gen__f">
+<label for="genName">Название товара</label>
+<input type="text" id="genName" value="Печенье овсяное" maxlength="34">
+<label for="genPrice">Цена на этикетке</label>
+<input type="text" id="genPrice" value="4,99" maxlength="10">
+<label>Формат этикетки</label>
+<div class="sizes"><button data-s="58x40" class="on">58 × 40</button><button data-s="43x25">43 × 25</button><button data-s="70x50">70 × 50</button><button data-s="100x75">100 × 75</button></div>
+<button class="btn btn--m btn--lg" id="genGo" style="width:100%;justify-content:center">Отправить этот макет на расчёт</button>
+<p class="gen__note">Показываем, как будет читаться этикетка: название, цена, штрихкод и код маркировки. Формат и материал подберём под ваш товар и принтер.</p>
+</div>
+<div class="gen__stage">
+<div id="labelView">
+<div class="lv__t" id="lvName">Печенье овсяное</div>
+<div class="lv__p" id="lvPrice">4,99 BYN</div>
+<div class="lv__b"><div class="lv__bars"></div><div class="lv__dm"></div></div>
+<div class="lv__c" id="lvCode">4810123456</div>
+</div>
+</div>
+</div>
+</div></section><section class="sec sec--paper"><div class="wrap">
+<div class="sec__hd rv"><div><span class="mono">02 — Что нужно для макета</span><h2>Файлы и данные</h2></div><p style="max-width:44ch">Чем аккуратнее исходники, тем быстрее тираж.</p></div>
+<div class="g3"><div class="card rv d1"><span class="card__n">01</span><h3>Логотип</h3><p>Вектор: SVG, AI, EPS или PDF. Растр — только если другого нет.</p></div><div class="card rv d2"><span class="card__n">02</span><h3>Текст</h3><p>Название, состав, вес, производитель, срок годности, адрес.</p></div><div class="card rv d3"><span class="card__n">03</span><h3>Штрихкод</h3><p>Готовый код или данные для его генерации.</p></div><div class="card rv d3"><span class="card__n">04</span><h3>Код маркировки</h3><p>Файл с кодами, если товар подлежит маркировке.</p></div><div class="card rv d3"><span class="card__n">05</span><h3>Формат и материал</h3><p>Подскажем, если не знаете: зависит от упаковки и принтера.</p></div><div class="card rv d3"><span class="card__n">06</span><h3>Цвета</h3><p>Есть ли фирменные цвета, которые нельзя менять.</p></div></div>
+</div></section><section class="sec "><div class="wrap">
+<div class="sec__hd rv"><div><span class="mono">03 — Ошибки</span><h2>Почему этикетки не читаются</h2></div><p style="max-width:44ch">Пять причин, которые встречаются чаще всего.</p></div>
+<div class="labels rv"><div class="lab"><div class="lab__sku"><span>О-01</span><span>01</span></div><h3>Мелкий шрифт</h3><p>Состав набран 5 кеглем и не читается на полке.</p><div class="bars"></div></div><div class="lab"><div class="lab__sku"><span>О-02</span><span>02</span></div><h3>Штрихкод у края</h3><p>Код попал на изгиб или обрез — сканер не берёт.</p><div class="bars"></div></div><div class="lab"><div class="lab__sku"><span>О-03</span><span>03</span></div><h3>Низкий контраст</h3><p>Светлый код на светлом фоне: читается только глазами.</p><div class="bars"></div></div><div class="lab"><div class="lab__sku"><span>О-04</span><span>04</span></div><h3>Код поверх фото</h3><p>DataMatrix на пёстром фоне теряет контраст.</p><div class="bars"></div></div><div class="lab"><div class="lab__sku"><span>О-05</span><span>05</span></div><h3>Плотная вёрстка</h3><p>Всё сжато в один блок: ни воздуха, ни акцентов.</p><div class="bars"></div></div><div class="lab"><div class="lab__sku"><span>О-06</span><span>06</span></div><h3>Чужой формат</h3><p>Макет нарисован под другой размер этикетки.</p><div class="bars"></div></div></div>
+</div></section><section class="sec"><div class="wrap"><div class="cta rv">
+<div><span class="mono">Считаем тираж</span><h2 style="margin-top:9px">Пришлите макет — вернёмся с ценой и сроком</h2>
+<p style="color:#5A5852;margin-top:10px;max-width:46ch">Считаем по тиражу, формату и материалу. Если макета нет — нарисуем.</p></div>
+<div class="cta__b"><a class="btn btn--m btn--lg" href="#zayavka">Оставить заявку</a><a class="btn btn--l btn--lg" href="tel:+375295566397">+375 (29) 556-63-97</a></div>
+</div></div></section><footer class="ft"><div class="wrap">
+<div class="ft__in">
+<div><b>Грейс Лейбл</b><p style="color:#B9B5AE;max-width:34ch">Печать термоэтикетки в Гродно: любые тиражи, дизайн, маркировка и работа с «Честным знаком».</p></div>
+<div><span class="mono">Телефоны</span><div class="ft__l"><a href="tel:+375295566397">+375 (29) 556-63-97</a><a href="tel:+375445566397">+375 (44) 556-63-97</a><a href="https://wa.me/375295566397" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<div><span class="mono">Адрес</span><div class="ft__l"><span>ул. Герасимовича, 1</span><span>Гродно, Гродненская обл.</span><span>гарантия 90 дней</span></div></div>
+</div>
+<div class="ft__b"><span>© ООО «Грейс Лейбл»</span><span>термоэтикетка · маркировка · дизайн</span></div>
+</div></footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
